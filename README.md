@@ -2,6 +2,10 @@
 
 This project explores brachistochrone-style optimal trajectories within the Solar System. The goal is to build a calculator that determines minimum-time transfer paths between planetary bodies while accounting for realistic mission constraints.
 
+![Screenshot of the documented Earth-to-Mars example](earth-mars-example.png)
+*Screenshot of the documented example output below.*
+
+
 ## Project Vision
 - Model the classical brachistochrone problem for interplanetary travel.
 - Incorporate solar gravity and planetary orbits to assess real mission feasibility.
